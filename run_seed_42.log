@@ -1,0 +1,37 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [04:12<04:12, 252.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [04:29<00:00, 114.13s/it]Loading checkpoint shards: 100%|██████████| 2/2 [04:29<00:00, 134.93s/it]
+Done
+
+=== 运行 gen_exp_trajs.py ===
+命令: python gen_exp_trajs.py --dataset bostonbombings --seed 42 --llm_id mistralai/Mistral-7B-Instruct-v0.1
+C:\Users\Administrator\anaconda3\Lib\site-packages\torch\autograd\graph.py:824: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:181.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+forrtl: error (200): program aborting due to control-C event
+Image              PC                Routine            Line        Source             
+libifcoremd.dll    00007FFC0D8BDF54  Unknown               Unknown  Unknown
+KERNELBASE.dll     00007FFE6802B99D  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FFE6A26E8D7  Unknown               Unknown  Unknown
+ntdll.dll          00007FFE6AC0C53C  Unknown               Unknown  Unknown
+'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL:'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurre'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL:'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurre'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL:'HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /vinai/bertweet-large/resolve/main/config.json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurreLoading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:37<00:37, 37.38s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 17.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:41<00:00, 20.74s/it]
+Done
+ env_file_path, cache_file, embedder, tokenizer, n_sample=n_sample, seed=seed, model_id=model_id)
+  File "N:\Few-Shot-EARD-main\gen_exp_trajs.py", line 507, in get_exp_trajs
+    cached_results = pickle.load(f)
+                     ^^^^^^^^^^^^^^
+_pickle.UnpicklingError: pickle data was truncated
+
+=== 运行 gen_exp_trajs.py ===
+命令: python gen_exp_trajs.py --dataset bostonbombings --seed 42 --llm_id mistralai/Mistral-7B-Instruct-v0.1
+
+=== 运行 main.py ===
+命令: python main.py --dataset bostonbombings --seed 42 --llm_id mistralai/Mistral-7B-Instruct-v0.1
+当前工作目录: N:\Few-Shot-EARD-main
+开始时间: 2026-01-10 10:36:49
+结束时间: 2026-01-10 10:36:49
+退出码: 0
+
+=== 运行 main.py ===
+命令: python main.py --dataset bostonbombings --seed 42 --llm_id mistralai/Mistral-7B-Instruct-v0.1
+当前工作目录: N:\Few-Shot-EARD-main
+开始时间: 2026-01-10 10:39:49
+结束时间: 2026-01-10 10:39:49
+退出码: 0
